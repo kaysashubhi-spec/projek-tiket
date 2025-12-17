@@ -104,6 +104,8 @@ class EventController extends Controller
                 ]
             ], 400);
         }
+        
+
 
         $event->update($data);
         $event->load('category');

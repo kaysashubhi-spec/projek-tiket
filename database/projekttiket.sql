@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 16, 2025 at 05:48 PM
+-- Generation Time: Dec 17, 2025 at 07:45 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.2.27
 
@@ -94,7 +94,10 @@ INSERT INTO `events` (`id`, `category_id`, `title`, `description`, `location`, `
 (1, 1, 'Konser Sheila On 7', 'Konser musik terbesar tahun ini', 'Jakarta', '2025-12-20 19:00:00', '250000.00', 'https://example.com/konser.jpg', '2025-12-15 20:22:52', '2025-12-15 20:22:52'),
 (2, 2, 'Rakit AI Bersama', 'Mempelajari dasar IoT', 'Semarang', '2025-12-19 07:00:00', '200000.00', 'https://example.com/olahraga.jpg', '2025-12-15 21:35:10', '2025-12-16 07:27:20'),
 (4, 1, 'Papandayan Jazz Festival', 'Festival jazz tahunan', 'Bandung', '2025-10-07 18:00:00', '250000.00', 'https://example.com/jazzfest.jpg', '2025-12-16 06:40:37', '2025-12-16 07:47:07'),
-(5, 4, 'Stop Rebahan Mulu', 'Aktivitas fisik', 'Bandung', '2025-10-07 08:00:00', '120000.00', 'https://example.com/sports.jpg', '2025-12-16 08:13:27', '2025-12-16 08:13:27');
+(5, 4, 'Stop Rebahan Mulu', 'Aktivitas fisik', 'Bandung', '2025-10-07 08:00:00', '120000.00', 'https://example.com/sports.jpg', '2025-12-16 08:13:27', '2025-12-16 08:13:27'),
+(6, 2, 'Nailong Goes to School', 'Acara edukasi anak anak', 'Cirebon', '2025-12-12 09:00:00', '15000.00', 'https://example.com/nailong.jpg', '2025-12-17 00:26:25', '2025-12-17 00:26:25'),
+(7, 2, 'Seminar Rakit AI 26', 'Belajar seputar IoT', 'Cirebon', '2026-01-01 09:00:00', '200000.00', 'https://example.com/seminar.jpg', '2025-12-17 00:31:24', '2025-12-17 00:31:24'),
+(8, 1, 'BTS Goes to GBK', 'Konser BTS', 'Jakarta', '2026-12-01 18:00:00', '60000000.00', 'https://example.com/bts.jpg', '2025-12-17 00:38:37', '2025-12-17 00:38:37');
 
 -- --------------------------------------------------------
 
@@ -215,7 +218,11 @@ INSERT INTO `personal_access_tokens` (`id`, `tokenable_type`, `tokenable_id`, `n
 (5, 'App\\Models\\User', 4, 'api', '7bdb8fef78005e35e78f633b212d8e377efcdea3f439e5171df2df50c5549b1d', '[\"*\"]', NULL, NULL, '2025-12-15 21:32:53', '2025-12-15 21:32:53'),
 (7, 'App\\Models\\User', 5, 'api', 'ad61d198ab4644cf9ecdb1d1d7bb6f9649cb9546ed53a07dce48ed0cc18b231d', '[\"*\"]', '2025-12-15 21:55:01', NULL, '2025-12-15 21:49:39', '2025-12-15 21:55:01'),
 (11, 'App\\Models\\User', 7, 'api', '6a7c1b68d99dbe38a99e7a49d29668c7bd0f819bf180ef5227504abf5fc8b1cd', '[\"*\"]', NULL, NULL, '2025-12-16 05:19:05', '2025-12-16 05:19:05'),
-(14, 'App\\Models\\User', 9, 'api', '335fa2498a6d79af4cad542207cb5f8e8133cf37c7a88321eeeb13ae96707b7d', '[\"*\"]', NULL, NULL, '2025-12-16 08:27:32', '2025-12-16 08:27:32');
+(14, 'App\\Models\\User', 9, 'api', '335fa2498a6d79af4cad542207cb5f8e8133cf37c7a88321eeeb13ae96707b7d', '[\"*\"]', NULL, NULL, '2025-12-16 08:27:32', '2025-12-16 08:27:32'),
+(18, 'App\\Models\\User', 2, 'api', '6a28cf065a3659bc771e05ce060aa2a388a32db558f9eea1040239b40f89c2a4', '[\"*\"]', NULL, NULL, '2025-12-16 23:51:29', '2025-12-16 23:51:29'),
+(19, 'App\\Models\\User', 2, 'api', '9c04c7ea79253210504b99539efd5ec9fe97dd978be2f47a34cdc923c4c1c117', '[\"*\"]', NULL, NULL, '2025-12-16 23:51:53', '2025-12-16 23:51:53'),
+(20, 'App\\Models\\User', 2, 'api', 'f89c452e81b4652fc49845f312e21bc6f7f496ab6c36923dc048098f56d2f71b', '[\"*\"]', NULL, NULL, '2025-12-16 23:54:36', '2025-12-16 23:54:36'),
+(26, 'App\\Models\\User', 1, 'api', 'f600f778218c6f007863e081cdee3e6cdf72c5e67d2f9b819ebb155afcf99e64', '[\"*\"]', '2025-12-17 00:43:56', NULL, '2025-12-17 00:41:10', '2025-12-17 00:43:56');
 
 -- --------------------------------------------------------
 
@@ -255,12 +262,9 @@ CREATE TABLE `transactions` (
 --
 
 INSERT INTO `transactions` (`id`, `user_id`, `event_id`, `quantity`, `total_price`, `status`, `transaction_date`, `created_at`, `updated_at`) VALUES
-(1, 3, 1, 2, '500000.00', 'pending', '2025-12-16 03:29:47', '2025-12-15 20:29:47', '2025-12-15 20:29:47'),
-(2, 5, 2, 4, '480000.00', 'pending', '2025-12-16 04:51:45', '2025-12-15 21:51:45', '2025-12-15 21:51:45'),
-(3, 5, 2, 4, '480000.00', 'pending', '2025-12-16 04:55:01', '2025-12-15 21:55:01', '2025-12-15 21:55:01'),
-(4, 4, 2, 3, '360000.00', 'success', '2025-12-16 11:58:22', '2025-12-16 04:58:22', '2025-12-16 05:01:46'),
-(5, 8, 1, 2, '500000.00', 'pending', '2025-12-16 13:17:52', '2025-12-16 06:17:52', '2025-12-16 06:17:52'),
-(6, 8, 1, 5, '1250000.00', 'pending', '2025-12-16 13:20:35', '2025-12-16 06:20:35', '2025-12-16 06:20:35');
+(1, 1, 1, 2, '500000.00', 'pending', '2025-12-17 07:43:20', '2025-12-17 00:43:20', '2025-12-17 00:43:20'),
+(2, 1, 4, 2, '500000.00', 'pending', '2025-12-17 07:43:33', '2025-12-17 00:43:33', '2025-12-17 00:43:33'),
+(3, 1, 2, 2, '400000.00', 'pending', '2025-12-17 07:43:46', '2025-12-17 00:43:46', '2025-12-17 00:43:46');
 
 -- --------------------------------------------------------
 
@@ -286,15 +290,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `role`, `remember_token`, `created_at`, `updated_at`, `last_login_at`) VALUES
-(1, 'User Test', 'user@test.com', NULL, '$2y$12$NEJJpoJj1VuJtFvIYm7uL.Xqmvuz0dtUYn6e8Gb3UsTbP78rpe3JC', 'user', NULL, '2025-12-15 18:59:27', '2025-12-15 18:59:27', NULL),
-(2, 'Kila', 'kylaa@test.com', NULL, '$2y$12$25KQLAnfKIWBkaiuZLJ5AusPg2noST9x6ivLwgfzzS5dMllW7Y1KS', 'user', NULL, '2025-12-15 19:01:39', '2025-12-15 19:01:39', NULL),
-(3, 'Kila', 'kilasy@test.com', NULL, '$2y$12$xkZXXnvMnJj6YDzxNlp.n.mEpxlEyca2aHm4U8PR7M6AqO4LSzIBO', 'user', NULL, '2025-12-15 19:03:13', '2025-12-15 19:03:13', NULL),
-(4, 'Admin', 'admin@example.com', NULL, '$2y$12$yi3cv8svSkKAdUe3uoSj6eq8p5jWfXuhk8Yxg2RcsUNUZixEeKUiu', 'admin', NULL, '2025-12-15 21:32:15', '2025-12-16 06:39:30', '2025-12-16 06:39:30'),
-(5, 'Nadia', 'nanad@test.com', NULL, '$2y$12$/DIjGmZMAMbeXKMU24ImseDedWhdK0cVW9COyoVv48568vXmjbZmq', 'user', NULL, '2025-12-15 21:49:39', '2025-12-15 21:49:39', NULL),
-(6, 'Farah', 'farah@test.com', NULL, '$2y$12$SJLe9eCIIq.debXib4b.Cu1qojFp3W9kcM9mVuusa//NExFMnvuTO', 'user', NULL, '2025-12-16 04:48:36', '2025-12-16 04:48:36', NULL),
-(7, 'Fixed', 'fixed@example.com', NULL, '$2y$12$s9AS2VZhnD0dputWBlX99O8sPkey1IrhYOKCh5Wpo/nglY7ChaqZu', 'user', NULL, '2025-12-16 05:19:04', '2025-12-16 05:19:04', NULL),
-(8, 'Fixed', 'udahini@mail.com', NULL, '$2y$12$CWcW.NyMfOiS03enifP5UevaSZ3j.Rvux8RluRMyNpIv/TKzHaH3W', 'user', NULL, '2025-12-16 05:19:43', '2025-12-16 05:19:43', NULL),
-(9, 'Kayys', 'kaaay@mail.com', NULL, '$2y$12$MXA78zalj.bVKsABlZeaQ.Uzj/UanQ3tSX4/JMPvIDvQd6zFEIjgy', 'user', NULL, '2025-12-16 08:27:32', '2025-12-16 08:27:32', NULL);
+(1, 'kamuaku', 'kamuaku@test.com', NULL, '$2y$12$tB.OCFI8ROIfpk8gLEe4c.4g/ic0U8mFW0M1hMHVHIUmdATEnYqru', 'user', NULL, '2025-12-16 23:44:26', '2025-12-16 23:44:26', NULL),
+(2, 'Admin', 'admin@test.com', NULL, '$2y$12$HwzgsVg4Pr.HeVAu5JWuOOYrHXK1qNMLYz.w7cu58VikEPVTX88.2', 'admin', NULL, '2025-12-16 23:49:37', '2025-12-16 23:54:54', '2025-12-16 23:54:54');
 
 --
 -- Indexes for dumped tables
@@ -403,7 +400,7 @@ ALTER TABLE `categories`
 -- AUTO_INCREMENT for table `events`
 --
 ALTER TABLE `events`
-  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT for table `failed_jobs`
@@ -427,19 +424,19 @@ ALTER TABLE `migrations`
 -- AUTO_INCREMENT for table `personal_access_tokens`
 --
 ALTER TABLE `personal_access_tokens`
-  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=27;
 
 --
 -- AUTO_INCREMENT for table `transactions`
 --
 ALTER TABLE `transactions`
-  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- Constraints for dumped tables
