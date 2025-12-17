@@ -57,9 +57,6 @@ class AuthController extends Controller
         ], 401);
     }
 
-    $user->last_login_at = now();
-    $user->save();
-
     $token = $user->createToken('api')->plainTextToken;
 
     return response()->json([
@@ -74,12 +71,12 @@ class AuthController extends Controller
                 'id' => $user->id,
                 'name' => $user->name,
                 'email' => $user->email,
-                'role' => $user->role,
-                'last_login_at' => $user->last_login_at
+                'role' => $user->role
             ]
         ]
     ]);
 }
+
 
 
     public function logout(Request $request)
